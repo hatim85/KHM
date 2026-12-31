@@ -1,9 +1,11 @@
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 
+const backendUrl = import.meta.env.VITE_BACKEND_URL?.replace(/\/$/, '') || '';
+
 export const reportApi = createApi({
   reducerPath: 'reportApi',
   baseQuery: fetchBaseQuery({
-    baseUrl: `${process.env.BACKEND_URL}/api/reports`,
+    baseUrl: `${backendUrl}/api/reports`,
     credentials: 'include',
   }),
   tagTypes: ['Report'],
