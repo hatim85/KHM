@@ -3,7 +3,7 @@ import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 export const reportApi = createApi({
   reducerPath: 'reportApi',
   baseQuery: fetchBaseQuery({
-    baseUrl: 'https://khm-erp.duckdns.org/api/reports',
+    baseUrl: `${process.env.BACKEND_URL}/api/reports`,
     credentials: 'include',
   }),
   tagTypes: ['Report'],

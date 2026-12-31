@@ -23,11 +23,11 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://khm-erp.duckdns.org',
+        target: process.env.BACKEND_URL,
         changeOrigin: true,
       },
       '/pdfs': {
-        target: 'https://khm-erp.duckdns.org',
+        target: process.env.BACKEND_URL,
         changeOrigin: true,
       }
     },
